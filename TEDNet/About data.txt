@@ -1,0 +1,6 @@
+1.Data Availability Statement
+The EEG data used in this study (and referenced in the training/evaluation code) will be made publicly available upon completion of the project. This ensures transparency, enables other researchers to reproduce the results, and supports further advancements in related fields (e.g., sensory EEG signal analysis, deep learning for biomedical data). Details on the data repository (e.g., Mendeley Data, Figshare) and access instructions will be provided alongside the final project deliverables.
+Key Notes for Readers
+Model Design Rationale: TEDNet’s integration of CNNs, attention mechanisms, and Transformers balances local feature extraction (critical for EEG signal details) and global context modeling (essential for capturing inter-signal dependencies).
+Reproducibility: The code includes fixed hyperparameters, detailed metric tracking, and a data availability plan—core principles for rigorous academic research.
+Task Adaptability: While tailored for taste EEG classification (4 output classes), the model can be adapted to other structured data tasks by adjusting input dimensions, output classes, and hyperparameters in the config() function.
